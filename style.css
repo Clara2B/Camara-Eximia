@@ -1,0 +1,111 @@
+/* Estilos Base*/
+* {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3eee6;
+}
+
+
+
+/* Estilos do Header */
+.header {
+    background-color: #9a8761;
+    color: #ffff;
+    text-align: center;
+    font-size: 15px;
+    padding: 18px;
+}
+.quadrado {
+    font-family: georgia;
+    width: 90%;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffff;
+    text-align: center;
+}
+.quadrado p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    color: #ffff;
+    text-align: center;
+}
+
+/* Estilos Sobre */
+.box1 {
+    background-image: linear-gradient(rgba(6, 22, 79, 0.685), rgba(0, 0, 0, 0.8)), url("img/fundosobre.jpg");
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 80px;
+    margin-bottom: 4%;
+}
+.box1 p {
+    width: 38%;
+    margin: 0 auto;
+    font-size: 1.4em;
+    color: #e2e9f2;
+    text-align: start;
+    line-height: 1.5;
+    font-weight: normal;
+}
+.box1 h2 {
+    width: 38%;
+    margin: 0 auto;
+    font-family: georgia;
+    font-size: 2.6rem;
+    font-weight: bold;
+    color: #f1dab9;
+    text-align: start;
+    margin-bottom: 40px;
+}
+
+
+
+/* Estilos Serviços */
+.services {
+    background-color: #f3eee6;
+    margin-bottom: 6%;
+    #servicos {
+        font-size: 2.2rem;
+        font-weight: bold;
+        color: #251804;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+}
+.lista-servicos {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+}
+.card {
+    background-color: #e3dfd5;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 6px 8px rgba(140, 124, 104, 0.486);
+    width: 26%;
+}
+li.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.4s ease;
+}
+li.card p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #2c1e08;
+    margin-bottom: 10px;
+}
+
+img {
+    height: 240px;
+    width: auto;
+    border-radius: 10px;
+    box-shadow: 0px 6px 8px rgba(2, 24, 53, 0.486);
+    margin: 10px;
+}
