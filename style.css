@@ -120,7 +120,7 @@ nav ul li a:hover {
 .services {
     background-color: #e6d9c4;
     height: 600px;
-    padding: 50px;
+    padding: 30px;
     margin-bottom: 7%;
     #servicos {
         font-size: 2.2rem;
@@ -140,7 +140,7 @@ nav ul li a:hover {
 .card {
     background-color: #fffcf4;
     border-radius: 10px;
-    padding: 20px;
+    padding: 25px;
     text-align: center;
     box-shadow: 0px 6px 8px rgba(140, 124, 104, 0.486);
     width: 26%;
@@ -169,7 +169,7 @@ li.card p {
 
 /* Estilos de Imagem */
 img {
-    height: 210px;
+    height: 200px;
     width: auto;
     border-radius: 10px;
     align-items: center;
@@ -198,7 +198,7 @@ img {
     box-shadow: 0px 6px 8px rgba(2, 24, 53, 0.557);
 }
 .conteudo-ctt {
-    width: 50%;
+    width: 100%;
     margin: 0 auto;
     font-size: 1.2rem;
     color: #2c1e08;
@@ -216,6 +216,49 @@ img {
     margin-top: 20px;
 }
 
+/* Estilos Formulário */
+form {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 12px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #0d2158;
+    background-color: #f3f0eb00;
+}
+button {
+    padding: 10px;
+    width: 200px;
+    background-color: #0d2158;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    margin-top: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #183788;
+}
+h3 #form-titulo {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #251804;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
 
 
 
@@ -223,12 +266,11 @@ img {
 .footer {
     background-color: #0f1c2e;
     color: #cbd5e1;
-    padding-top: 4rem;
+    padding-top: 40px;
 }
 .footer-container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 40px 40px 10rem;
     display: grid;
     grid-template-columns: 2fr 1fr 1.5fr;
     gap: 3rem;

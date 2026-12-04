@@ -69,10 +69,15 @@
     <h2 class="txt-contato" id="contato">Contato</h2>
     <div class="contato">
     <img src="img/contato.png" alt="Telefone e envelope em contexto de escritório, representando canais de contato." id="contact-image">
-
     <div class="conteudo-ctt">
-        <p>Entre em contato conosco para mais informações sobre nossos serviços e como podemos ajudá-lo a resolver seus conflitos de forma eficiente e justa.</p>
-           
+        <form action="/receber-dados" method="post">
+        <h3 id="form-titulo">Envie uma mensagem</h3>
+        Nome: <input type="text" placeholder="Nome" required>
+        Email: <input type="email" placeholder="Email" required>
+        Mensagem: <textarea placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+        </form> 
+    </div>
     </div>
     </div>
 
